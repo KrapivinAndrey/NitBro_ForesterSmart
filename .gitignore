@@ -1,0 +1,19 @@
+# Секреты и настройки локального окружения
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.venv/
+venv/
+
+# Генерируемые и временные файлы
+__pycache__/
+*.py[cod]
+node_modules/
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
