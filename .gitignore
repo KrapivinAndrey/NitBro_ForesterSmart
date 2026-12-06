@@ -5,12 +5,47 @@
 *.pem
 *.key
 .aws/
+
+# Python: виртуальные окружения и кэш
 .venv/
 venv/
-
-# Генерируемые и временные файлы
+env/
+ENV/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Python: упаковка и отчёты о покрытии
+*.egg-info/
+.eggs/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Python и Arduino: результаты сборки
+build/
+dist/
+
+# Arduino / PlatformIO: локальные зависимости и прошивки
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.hex
+*.eep
+*.uf2
+
+# Исходники .py, .ino, .h, .cpp, схемы и модели сохраняем в Git.
+# requirements*.txt, pyproject.toml, lock-файлы, platformio.ini
+# и sketch.yaml также сохраняем для воспроизводимости проекта.
+
+# Прочие генерируемые и временные файлы
 node_modules/
 *.tmp
 *.log
